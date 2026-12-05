@@ -24,4 +24,6 @@ class Vector:
         return Vector(self.x + other.x, self.y + other.y)
 
     def __mul__(self, scalar):
+        # Warning: This allows multiplying a Vector by a scalar
+        # not vice a versa.
         return Vector(self.x * scalar, self.y * scalar)
